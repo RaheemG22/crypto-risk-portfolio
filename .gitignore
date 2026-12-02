@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Raw downloads stay local; reports/ is committed so results show on GitHub
+data/raw/
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
